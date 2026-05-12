@@ -1,0 +1,6 @@
+# Ignore all non-markdown files
+*.*
+# Exception: README.md
+!README.md
+# Keep .md files
+!*.md
